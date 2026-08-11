@@ -28,7 +28,7 @@ namespace ControlInventario_MVVM.Services
 
         public Task AgregarAsync(Producto producto)
         {
-           
+           //Extra
         }
 
         public Task EliminarAsync(int productoId)
